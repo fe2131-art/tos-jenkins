@@ -1,0 +1,49 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: jenkins/jenkins:2.593-jdk21
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # JENKINS_HOME: jobs, builds, plugins, users and the initial
+      # admin password all live here. The entrypoint copies the
+      # image's reference files (/usr/share/jenkins/ref) into this
+      # directory on first boot, which is the documented usage
+      # (-v jenkins_home:/var/jenkins_home); an empty TOS data folder
+      # is filled the same way, so nothing is hidden by the mount.
+      - /Volume1/DockerAppData/__APP_ID__/data:/var/jenkins_home
+    # Web UI only. The inbound agent port 50000/tcp (exposed by the
+    # image for JNLP agents) is intentionally not published, the
+    # same as Gitea's SSH port in #4: the package serves the web UI,
+    # and an agent that needs 50000 can be wired up by the user.
+    ports:
+      - "18097:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The image runs as its own jenkins user (uid 1000, Dockerfile
+    # at jenkinsci/docker master: ARG uid=1000, USER jenkins); the
+    # package follows the established TOS pattern (1000:1000, as in
+    # #1-#4 and #7) so the data directory is writable by the server
+    # process. No JAVA_OPTS override: the default JVM heap applies,
+    # and the .lang warns that Jenkins (Java) uses more memory than
+    # most apps on this store.
+    user: "1000:1000"
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config, but the image
+      # ships curl (Dockerfile: apt-get install curl) and Jenkins
+      # answers /login with 200 once the web server is up, including
+      # during the first-run setup wizard (verified live, see
+      # research/terramaster-apps-18.md). start_period is generous
+      # because the first boot extracts the WAR and prepares the
+      # wizard, which takes well over a minute on a NAS-class host.
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8080/login >/dev/null || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 180s
+
+x-app-meta:
+  web:
+    port: 18097
+    protocol: http

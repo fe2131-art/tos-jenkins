@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Jenkins TOS 7 Docker application.
+# File name MUST be: jenkins.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins 是一款开源自动化服务器，用于构建、测试和部署软件。它通过 8080 端口的网页界面运行任务与流水线。基于 Jenkins 官方 Docker 镜像（MIT 许可证）打包。首次启动会显示安装向导，初始管理员密码位于数据文件夹的 secrets/initialAdminPassword。本包不开放入站代理端口 50000。Jenkins 基于 Java 运行，内存占用高于本商店的大多数应用，请为 NAS 保留足够的空闲内存。"
+
+[zh-hk]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins 是一款開源自動化伺服器，用於建置、測試和部署軟件。它透過 8080 連接埠的網頁介面執行任務與流水線。基於 Jenkins 官方 Docker 映像（MIT 授權）打包。首次啟動會顯示安裝精靈，初始管理員密碼位於數據文件夾的 secrets/initialAdminPassword。本包不開放入站代理連接埠 50000。Jenkins 基於 Java 運行，記憶體佔用高於本商店的大多數應用，請為 NAS 保留足夠的空閒記憶體。"
+
+[en-us]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins is an open-source automation server for building, testing and deploying software. It runs jobs and pipelines from a web UI on port 8080. Packaged from the official Jenkins Docker image (MIT license). On first start Jenkins shows the setup wizard; the initial admin password is in the data folder at secrets/initialAdminPassword. The inbound agent port 50000 is not published by this package. Jenkins runs on Java and uses more memory than most apps on this store, so keep enough free RAM on the NAS."
+
+[ko-kr]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins는 소프트웨어를 빌드, 테스트, 배포하는 오픈 소스 자동화 서버입니다. 8080 포트의 웹 UI에서 작업과 파이프라인을 실행합니다. 공식 Jenkins Docker 이미지(MIT 라이선스)를 기반으로 패키징되었습니다. 첫 시작 시 설정 마법사가 표시되며, 초기 관리자 비밀번호는 데이터 폴더의 secrets/initialAdminPassword에 있습니다. 인바운드 에이전트 포트 50000은 이 패키지에서 공개하지 않습니다. Jenkins는 Java로 동작하며 이 스토어의 다른 앱보다 메모리를 많이 사용하므로 NAS에 충분한 여유 RAM을 확보하세요."
+
+[ja-jp]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins はソフトウェアのビルド・テスト・デプロイを行うオープンソースの自動化サーバーです。8080 番ポートのウェブ UI からジョブとパイプラインを実行します。公式 Jenkins Docker イメージ（MIT ライセンス）を基にパッケージ化しました。初回起動時はセットアップウィザードが表示され、初期管理者パスワードはデータフォルダ内の secrets/initialAdminPassword にあります。インバウンドエージェント用ポート 50000 は本パッケージでは公開しません。Jenkins は Java 製で本ストアの多くのアプリよりメモリを多く使うため、NAS に十分な空き RAM を確保してください。"
+
+[de-de]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins ist ein Open-Source-Automatisierungsserver zum Bauen, Testen und Bereitstellen von Software. Er führt Jobs und Pipelines über eine Weboberfläche auf Port 8080 aus. Paketiert aus dem offiziellen Jenkins-Docker-Image (MIT-Lizenz). Beim ersten Start zeigt Jenkins den Einrichtungsassistenten; das anfängliche Admin-Passwort liegt im Datenordner unter secrets/initialAdminPassword. Der eingehende Agent-Port 50000 wird von diesem Paket nicht veröffentlicht. Jenkins läuft auf Java und verbraucht mehr Speicher als die meisten Apps in diesem Store, also halten Sie genügend freien RAM auf dem NAS bereit."
+
+[fr-fr]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins est un serveur d'automatisation open source pour compiler, tester et déployer des logiciels. Il exécute des tâches et des pipelines depuis une interface web sur le port 8080. Package créé à partir de l'image Docker officielle de Jenkins (licence MIT). Au premier démarrage, Jenkins affiche l'assistant de configuration ; le mot de passe administrateur initial se trouve dans le dossier de données, sous secrets/initialAdminPassword. Le port 50000 des agents entrants n'est pas publié par ce package. Jenkins fonctionne sur Java et consomme plus de mémoire que la plupart des applications de ce magasin : prévoyez suffisamment de RAM libre sur le NAS."
+
+[it-it]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins è un server di automazione open source per compilare, testare e distribuire software. Esegue job e pipeline da un'interfaccia web sulla porta 8080. Pacchetto basato sull'immagine Docker ufficiale di Jenkins (licenza MIT). Al primo avvio Jenkins mostra la procedura guidata di configurazione; la password iniziale dell'amministratore si trova nella cartella dei dati, in secrets/initialAdminPassword. La porta 50000 per gli agenti in entrata non viene pubblicata da questo pacchetto. Jenkins gira su Java e consuma più memoria della maggior parte delle app di questo store, quindi tenete abbastanza RAM libera sul NAS."
+
+[es-es]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins es un servidor de automatización de código abierto para compilar, probar y desplegar software. Ejecuta trabajos y pipelines desde una interfaz web en el puerto 8080. Empaquetado a partir de la imagen Docker oficial de Jenkins (licencia MIT). En el primer inicio, Jenkins muestra el asistente de configuración; la contraseña inicial del administrador está en la carpeta de datos, en secrets/initialAdminPassword. El puerto 50000 de agentes entrantes no se publica en este paquete. Jenkins funciona sobre Java y usa más memoria que la mayoría de las aplicaciones de esta tienda, así que mantén suficiente RAM libre en el NAS."
+
+[hu-hu]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "A Jenkins nyílt forráskódú automatizálási kiszolgáló szoftverek építéséhez, teszteléséhez és telepítéséhez. Feladatokat és folyamatokat futtat a 8080-as porton elérhető webes felületről. A hivatalos Jenkins Docker-kép (MIT licenc) alapján csomagolva. Első indításkor a Jenkins a beállító varázslót mutatja; a kezdeti rendszergazdai jelszó az adatmappában, a secrets/initialAdminPassword fájlban található. A bejövő ügynökök 50000-es portját ez a csomag nem teszi közzé. A Jenkins Java alapon fut, és több memóriát használ, mint a legtöbb alkalmazás ebben az áruházban, ezért hagyjon elegendő szabad RAM-ot a NAS-on."
+
+[pl-pl]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins to serwer automatyzacji typu open source do budowania, testowania i wdrażania oprogramowania. Uruchamia zadania i potoki z interfejsu internetowego na porcie 8080. Spakietowany z oficjalnego obrazu Docker Jenkins (licencja MIT). Przy pierwszym uruchomieniu Jenkins wyświetla kreatora konfiguracji; początkowe hasło administratora znajduje się w folderze danych, w pliku secrets/initialAdminPassword. Port 50000 dla agentów przychodzących nie jest publikowany w tym pakiecie. Jenkins działa na Javie i zużywa więcej pamięci niż większość aplikacji w tym sklepie, dlatego należy zostawić wystarczająco dużo wolnej pamięci RAM na NAS."
+
+[tr-tr]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins, yazılım derlemek, test etmek ve dağıtmak için açık kaynaklı bir otomasyon sunucusudur. İşleri ve işlem hatlarını 8080 numaralı bağlantı noktasındaki web arayüzünden çalıştırır. Resmî Jenkins Docker görüntüsünden (MIT lisansı) paketlenmiştir. İlk başlatmada Jenkins kurulum sihirbazını gösterir; ilk yönetici parolası veri klasöründeki secrets/initialAdminPassword dosyasındadır. Gelen aracı bağlantı noktası 50000 bu paket tarafından yayınlanmaz. Jenkins, Java üzerinde çalışır ve bu mağazadaki çoğu uygulamadan daha fazla bellek kullanır; bu nedenle NAS'ta yeterli boş RAM bırakın."
+
+[ru-ru]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins — это сервер автоматизации с открытым исходным кодом для сборки, тестирования и развертывания программного обеспечения. Он запускает задания и конвейеры из веб-интерфейса на порту 8080. Собран из официального Docker-образа Jenkins (лицензия MIT). При первом запуске Jenkins показывает мастер настройки; начальный пароль администратора находится в папке данных по адресу secrets/initialAdminPassword. Входящий порт агента 50000 в этом пакете не публикуется. Jenkins работает на Java и потребляет больше памяти, чем большинство приложений в этом магазине, поэтому оставьте достаточно свободной оперативной памяти на NAS."
+
+[pt-pt]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "O Jenkins é um servidor de automação de código aberto para compilar, testar e implementar software. Executa tarefas e pipelines a partir de uma interface web na porta 8080. Empacotado a partir da imagem Docker oficial do Jenkins (licença MIT). No primeiro arranque, o Jenkins mostra o assistente de configuração; a palavra-passe inicial do administrador está na pasta de dados, em secrets/initialAdminPassword. A porta 50000 dos agentes de entrada não é publicada por este pacote. O Jenkins corre sobre Java e usa mais memória do que a maioria das aplicações desta loja, por isso mantenha RAM livre suficiente no NAS."
+
+[cs-cz]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins je open-source automatizační server pro sestavování, testování a nasazování softwaru. Spouští úlohy a pipeline z webového rozhraní na portu 8080. Zabalen z oficiálního Docker obrazu Jenkins (licence MIT). Při prvním spuštění Jenkins zobrazí průvodce nastavením; počáteční heslo správce je ve složce s daty v souboru secrets/initialAdminPassword. Vstupní port agentů 50000 tento balíček nezveřejňuje. Jenkins běží na Javě a spotřebuje více paměti než většina aplikací v tomto obchodě, proto na NAS nechte dostatek volné paměti RAM."
+
+[da-dk]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins er en open source-automatiseringsserver til at bygge, teste og implementere software. Den kører jobs og pipelines fra en webgrænseflade på port 8080. Pakket fra det officielle Jenkins Docker-image (MIT-licens). Ved første opstart viser Jenkins opsætningsguiden; den indledende administratoradgangskode ligger i datamappen under secrets/initialAdminPassword. Den indgående agentport 50000 offentliggøres ikke af denne pakke. Jenkins kører på Java og bruger mere hukommelse end de fleste apps i denne butik, så sørg for rigeligt ledig RAM på NAS'en."
+
+[nl-nl]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins is een opensource-automatiseringsserver voor het bouwen, testen en implementeren van software. Hij voert taken en pipelines uit via een webinterface op poort 8080. Verpakt vanuit de officiële Jenkins Docker-image (MIT-licentie). Bij de eerste start toont Jenkins de installatiewizard; het initiële beheerderswachtwoord staat in de datamap onder secrets/initialAdminPassword. De inkomende agentpoort 50000 wordt door dit pakket niet gepubliceerd. Jenkins draait op Java en verbruikt meer geheugen dan de meeste apps in deze winkel, dus houd voldoende vrije RAM op de NAS over."
+
+[nb-no]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins er en automatiseringsserver med åpen kildekode for å bygge, teste og distribuere programvare. Den kjører jobber og pipelines fra et webgrensesnitt på port 8080. Pakket fra det offisielle Jenkins Docker-bildet (MIT-lisens). Ved første oppstart viser Jenkins oppsettsveiviseren; det første administratorpassordet ligger i datamappen under secrets/initialAdminPassword. Den innkommende agentporten 50000 publiseres ikke av denne pakken. Jenkins kjører på Java og bruker mer minne enn de fleste apper i denne butikken, så hold nok ledig RAM på NAS-en."
+
+[sv-se]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins är en automatiseringsserver med öppen källkod för att bygga, testa och distribuera programvara. Den kör jobb och pipelines från ett webbgränssnitt på port 8080. Paketerad från den officiella Jenkins Docker-avbildningen (MIT-licens). Vid första starten visar Jenkins installationsguiden; det inledande administratörslösenordet finns i datamappen under secrets/initialAdminPassword. Den inkommande agentporten 50000 publiceras inte av detta paket. Jenkins körs på Java och använder mer minne än de flesta appar i den här butiken, så ha tillräckligt med ledigt RAM-minne på NAS-en."
+
+[el-gr]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Το Jenkins είναι ένας διακομιστής αυτοματισμού ανοιχτού κώδικα για τη δημιουργία, τη δοκιμή και την ανάπτυξη λογισμικού. Εκτελεί εργασίες και pipelines από μια διεπαφή ιστού στη θύρα 8080. Συσκευασμένο από την επίσημη εικόνα Docker του Jenkins (άδεια MIT). Κατά την πρώτη εκκίνηση το Jenkins εμφανίζει τον οδηγό εγκατάστασης· ο αρχικός κωδικός πρόσβασης διαχειριστή βρίσκεται στον φάκελο δεδομένων, στο secrets/initialAdminPassword. Η θύρα 50000 των εισερχόμενων πρακτόρων δεν δημοσιεύεται από αυτό το πακέτο. Το Jenkins τρέχει σε Java και χρησιμοποιεί περισσότερη μνήμη από τις περισσότερες εφαρμογές αυτού του καταστήματος, επομένως κρατήστε αρκετή ελεύθερη RAM στο NAS."
+
+[ro-ro]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins este un server de automatizare open source pentru compilarea, testarea și implementarea software-ului. Rulează joburi și pipeline-uri dintr-o interfață web pe portul 8080. Împachetat din imaginea Docker oficială Jenkins (licența MIT). La prima pornire, Jenkins afișează asistentul de configurare; parola inițială de administrator se află în folderul de date, la secrets/initialAdminPassword. Portul 50000 pentru agenții de intrare nu este publicat de acest pachet. Jenkins rulează pe Java și folosește mai multă memorie decât majoritatea aplicațiilor din acest magazin, așa că păstrați suficientă memorie RAM liberă pe NAS."
+
+[th-th]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins คือเซิร์ฟเวอร์อัตโนมัติแบบโอเพนซอร์สสำหรับสร้าง ทดสอบ และปรับใช้ซอฟต์แวร์ โดยจะรันงานและไปป์ไลน์จากเว็บอินเทอร์เฟซบนพอร์ต 8080 บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Jenkins (สัญญาอนุญาต MIT) เมื่อเริ่มครั้งแรก Jenkins จะแสดงตัวช่วยตั้งค่า รหัสผ่านผู้ดูแลระบบเริ่มต้นอยู่ในโฟลเดอร์ข้อมูลที่ secrets/initialAdminPassword พอร์ตเอเจนต์ขาเข้า 50000 ไม่ได้เผยแพร่ในแพ็กเกจนี้ Jenkins ทำงานบน Java และใช้หน่วยความจำมากกว่าการส่วนใหญ่ในร้านค้านี้ โปรดเหลือ RAM ว่างบน NAS ให้เพียงพอ"
+
+[vi-vn]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins là máy chủ tự động hóa mã nguồn mở để xây dựng, kiểm thử và triển khai phần mềm. Nó chạy các job và pipeline từ giao diện web trên cổng 8080. Được đóng gói từ image Docker chính thức của Jenkins (giấy phép MIT). Khi khởi động lần đầu, Jenkins hiển thị trình hướng dẫn thiết lập; mật khẩu quản trị ban đầu nằm trong thư mục dữ liệu tại secrets/initialAdminPassword. Cổng agent đến 50000 không được xuất bản bởi gói này. Jenkins chạy trên Java và dùng nhiều bộ nhớ hơn hầu hết các ứng dụng trong cửa hàng này, vì vậy hãy giữ đủ RAM trống trên NAS."
+
+[id-id]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins adalah server otomatisasi sumber terbuka untuk membangun, menguji, dan menyebarkan perangkat lunak. Server ini menjalankan job dan pipeline dari antarmuka web pada port 8080. Dikemas dari image Docker resmi Jenkins (lisensi MIT). Pada start pertama, Jenkins menampilkan wizard penyiapan; kata sandi admin awal berada di folder data pada secrets/initialAdminPassword. Port agen masuk 50000 tidak dipublikasikan oleh paket ini. Jenkins berjalan di Java dan memakai lebih banyak memori daripada kebanyakan aplikasi di toko ini, jadi sisakan RAM kosong yang cukup di NAS."
+
+[ar-sa]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins is an open-source automation server for building, testing and deploying software. It runs jobs and pipelines from a web UI on port 8080. Packaged from the official Jenkins Docker image (MIT license). On first start Jenkins shows the setup wizard; the initial admin password is in the data folder at secrets/initialAdminPassword. The inbound agent port 50000 is not published by this package. Jenkins runs on Java and uses more memory than most apps on this store, so keep enough free RAM on the NAS."
+
+[he-il]
+name = "Jenkins"
+auth = "__PUBLISHER__"
+descript = "Jenkins is an open-source automation server for building, testing and deploying software. It runs jobs and pipelines from a web UI on port 8080. Packaged from the official Jenkins Docker image (MIT license). On first start Jenkins shows the setup wizard; the initial admin password is in the data folder at secrets/initialAdminPassword. The inbound agent port 50000 is not published by this package. Jenkins runs on Java and uses more memory than most apps on this store, so keep enough free RAM on the NAS."
